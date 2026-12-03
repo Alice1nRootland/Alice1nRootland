@@ -34,19 +34,14 @@
 ### `> ls -la ~/projects`
 
 <p align="center">
-  <img width="100%" src="https://www.gitskins.com/api/section/projects?username=alice1nrootland&theme=github-dark" alt="Selected projects" />
+  <a href="https://github.com/Alice1nRootland/Hacking_Lab"><img width="48%" src="https://raw.githubusercontent.com/Alice1nRootland/Alice1nRootland/main/assets/hacking-lab.svg" alt="Hacking Lab" /></a>
+  <a href="https://github.com/Alice1nRootland/Portfolio"><img width="48%" src="https://raw.githubusercontent.com/Alice1nRootland/Alice1nRootland/main/assets/portfolio.svg" alt="Portfolio" /></a>
 </p>
-
-<div align="center">
-
-<a href="https://github.com/Alice1nRootland/Hacking_Lab"><img src="https://img.shields.io/badge/Hacking_Lab-Explore_Repository-00bcd4?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1520" alt="Hacking Lab" /></a>
-<a href="https://github.com/Alice1nRootland/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore_Repository-00bcd4?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1520" alt="Portfolio" /></a>
-
-</div>
 
 <p align="center">
-<sub>Security research, technical writeups, academic projects and creative experiments.</sub>
+  <sub>Security research · Technical writeups · Academic projects · Creative experiments</sub>
 </p>
+
 
 ### `> ./toolbox --list`
 
