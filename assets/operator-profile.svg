@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="340" viewBox="0 0 540 340">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e2c"/><stop offset="1" stop-color="#0b141e"/></linearGradient></defs>
+<rect x="1" y="1" width="538" height="338" rx="14" fill="url(#bg)" stroke="#315d80"/>
+<g font-family="monospace"><circle cx="20" cy="21" r="4" fill="#00e5f0"/><text x="34" y="25" fill="#8fa9bd" font-size="12">OPERATOR.PROFILE / 01</text><text x="520" y="25" text-anchor="end" fill="#00e5f0" font-size="11">● ONLINE</text><path d="M1 42H539 M20 126H520 M20 250H520" stroke="#28465d"/>
+<text x="20" y="80" font-size="30" font-weight="bold" fill="#eaf4f5">Faezzzploit<tspan fill="#00e5f0">_</tspan></text><text x="20" y="105" font-size="14" fill="#65c8ed">CYBERSECURITY STUDENT / CTF PLAYER</text>
+<g font-size="15" fill="#a2b5c5"><text x="20" y="153">LOCATION</text><text x="20" y="180">UNIVERSITY</text><text x="20" y="207">COMMUNITY</text><text x="20" y="234">ROLE</text></g><g font-size="15" fill="#eaf4f5"><text x="150" y="153">Malaysia</text><text x="150" y="180">UTeM</text><text x="150" y="207">CyberOps UTeM</text><text x="150" y="234">Vice President</text></g>
+<text x="20" y="275" fill="#00e5f0" font-size="11">ACTIVE FOCUS</text><text x="20" y="296" fill="#c4d4df" font-size="13">Offensive Security / Digital Forensics</text><text x="20" y="316" fill="#c4d4df" font-size="13">Reverse Engineering / CTF / Threat Intel</text></g></svg>
