@@ -45,18 +45,46 @@
 
 ### `> ./toolbox --list`
 
+<sub>CYBER ARSENAL // TOOLS OF THE TRADE</sub>
+
+#### `01` — Offensive Security
+
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-0B1520?style=for-the-badge&logo=kalilinux&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Nmap-0B1520?style=for-the-badge&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0B1520?style=for-the-badge&logo=burpsuite&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Metasploit-0B1520?style=for-the-badge&logo=metasploit&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Nessus-0B1520?style=for-the-badge&logoColor=00E5F0" />
+</p>
+
+#### `02` — Digital Forensics
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-0B1520?style=for-the-badge&logo=wireshark&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/TShark-0B1520?style=for-the-badge&logo=wireshark&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Sleuth_Kit-0B1520?style=for-the-badge&logoColor=00E5F0" />
+</p>
+
+#### `03` — Reverse Engineering
+
+<p>
+  <img src="https://img.shields.io/badge/Ghidra-0B1520?style=for-the-badge&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/Binary_Ninja-0B1520?style=for-the-badge&logoColor=00E5F0" />
+  <img src="https://img.shields.io/badge/GDB-0B1520?style=for-the-badge&logo=gnu&logoColor=00E5F0" />
+</p>
+
+#### `04` — Development & Automation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,cpp,linux,git,github,vscode&theme=dark" alt="Development toolkit" />
+</p>
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,vscode,cpp&theme=dark" alt="Programming languages and development tools" />
+`[ TOOLKIT LOADED // READY ]`
 
 </div>
 
-| Domain | Toolkit |
-| :--- | :--- |
-| Offensive Security | Kali Linux · Nmap · Burp Suite · Metasploit · Nessus |
-| Digital Forensics | Wireshark · TShark · Sleuth Kit |
-| Reverse Engineering | Ghidra · Binary Ninja · GDB |
-| Automation | Python · Bash · Git |
 
 ### `> ./telemetry --live`
 
