@@ -14,27 +14,22 @@
 
 </div>
 
+
 ### `> whoami`
 
-<img align="right" width="250" src="https://raw.githubusercontent.com/Alice1nRootland/Alice1nRootland/main/assets/chill-floating.gif" alt="Chill Floating" />
+<p align="center">
+  <img width="64%" src="https://raw.githubusercontent.com/Alice1nRootland/Alice1nRootland/main/assets/operator-profile.svg" alt="Faezzzploit operator profile" />
+  <img width="30%" src="https://raw.githubusercontent.com/Alice1nRootland/Alice1nRootland/main/assets/chill-floating.gif" alt="Chill Floating" />
+</p>
 
-Cybersecurity student at **Universiti Teknikal Malaysia Melaka (UTeM)**, CTF player and Vice President of **CyberOps UTeM**.
+<div align="center">
 
-**Operator:** Faezzzploit  
-**Location:** Malaysia  
-**Status:** Always Learning
+`[ SYSTEM STATUS: ALWAYS LEARNING ]`
 
-**Areas of interest**
+**Build. Break. Learn. Repeat.**
 
-- Offensive Security
-- Digital Forensics
-- Reverse Engineering
-- Capture The Flag (CTF)
-- Threat Intelligence
+</div>
 
-> Build. Break. Learn. Repeat.
-
-<br clear="all" />
 
 ### `> ls -la ~/projects`
 
